@@ -40,7 +40,7 @@
             <tbody>
               <tr v-for="(item, index) in users" :key="index">
                 <td>{{ index + 1 }}</td>
-                <td>{{ item.idit }}</td>
+                <td>{{ item.id }}</td>
                 <td>{{ item.fullname }}</td>
                 <td>{{ item.department }}</td>
                 <td>{{ item.tdate }}</td>
